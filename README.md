@@ -1,4 +1,4 @@
-# INF4127 TPE-3 – TP sur UNLocBoX et Analyse Convexe
+# INF4127 TPE Matlab Analyse Convexe
 
 ## Description du projet
 Ce TP consiste à étudier UNLocBoX dans le cadre de l'analyse convexe
