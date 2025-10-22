@@ -8,7 +8,7 @@ Le travail a été réalisé en groupe, en suivant deux objectifs principaux :
 1. Présentation académique : Produire une présentation de 15-20 slides expliquant de manière complète l’utilisation de UNLocBoX pour la résolution de problèmes convexes.
 2. Tutoriels pratiques : Produire deux tutoriels illustrant l’usage de UNLocBoX, accompagnés des scripts MATLAB correspondants.
 
-### Les deux tutoriel on ete realiser avec Matlab script Live donc on as des fichier .mlx
+### Les deux tutoriel on ete realiser avec Matlab script Live donc on as des fichiers  .mlx
 
 Les deux tutoriels réalisés sont :
 
